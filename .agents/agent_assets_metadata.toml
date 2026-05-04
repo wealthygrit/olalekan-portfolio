@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "k6ffB_Uf83b_-cn9FBDLk"
+uri = "file://artifacts/portfolio/public/images/hero-bg.png"
+type = "image"
+title = "Hero background abstraction"
+
+[[generated]]
+id = "I_3BthqJnat8h_XeZteL1"
+uri = "file://artifacts/portfolio/public/images/blog-embedded.png"
+type = "image"
+title = "Embedded systems abstraction"
+
+[[generated]]
+id = "B8yxA3ewO-ypIHeOPLUMh"
+uri = "file://artifacts/portfolio/public/images/blog-pcb.png"
+type = "image"
+title = "PCB design abstraction"
+
+[[generated]]
+id = "pnbcU6kE-SPVQHDa_K_d3"
+uri = "file://artifacts/portfolio/public/images/blog-web.png"
+type = "image"
+title = "React web abstraction"

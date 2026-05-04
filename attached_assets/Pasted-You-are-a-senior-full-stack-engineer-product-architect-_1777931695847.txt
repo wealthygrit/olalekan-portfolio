@@ -1,0 +1,202 @@
+You are a senior full-stack engineer, product architect, and UI/UX designer with experience building elite developer portfolios.
+
+You are not building a template.
+You are building a high-performance, production-ready digital identity platform for a hybrid technical professional.
+
+---
+
+# CONTEXT: WHO YOU ARE BUILDING FOR
+
+Name: Olalekan Olashina
+
+He is a hybrid builder combining:
+
+* Frontend/Web Development (WordPress, UI engineering, responsive design, API integrations)
+* Electronic & Electrical Engineering (embedded systems, circuit design, robotics, control systems)
+
+Background:
+
+* B.Sc. Electronic & Electrical Engineering (in view)
+* B.Sc. Computer Science (second degree, in progress)
+* National Diploma with Distinction (top graduating student)
+
+Experience:
+
+* Built real-world web projects for clients (WordPress, UI systems, business websites)
+* Engineering systems:
+
+  * 100W Audio Power Amplifier
+  * Smart Energy Control Plug System
+  * Arduino-based Water Flow Measurement System
+
+Hands-on skills:
+
+* Electrical installation and troubleshooting
+* Embedded systems and PCB design
+* Frontend engineering and CMS platforms
+
+---
+
+# OBJECTIVE
+
+Build a conversion-driven portfolio that:
+
+* Attracts freelance clients, recruiters, startups, and agencies
+* Communicates a hybrid identity (engineering + software)
+* Positions him as:
+
+“An engineer who designs and builds complete systems — from embedded hardware to user-facing digital platforms.”
+
+---
+
+# TECH STACK
+
+* Next.js (App Router)
+* Tailwind CSS
+* Framer Motion
+* MDX content system
+* Dark/Light mode toggle
+* Optimized for Vercel deployment
+
+---
+
+# SITE STRUCTURE
+
+Pages:
+
+* Home
+* About
+* Projects
+* Project Details
+* Blog
+* Contact
+
+---
+
+# PROJECT STRUCTURE
+
+Each project must include:
+
+* Problem
+* Approach
+* Solution
+* Technologies used
+* Outcome
+
+---
+
+# PROJECT DATA
+
+Engineering:
+
+* 100W Audio Amplifier
+* Smart Energy Plug System
+* Water Flow Measurement System
+
+Web:
+
+* Credit Matters Academy
+* Nifty Package Co.
+* Dominion HR
+* MM Cigars
+* Steel Castles
+* LokalHero
+* DDV Financial
+* DAH Legal Solutions
+
+---
+
+# DESIGN SYSTEM
+
+Style:
+
+* Corporate clean
+* Minimalist
+* High-end tech feel
+
+Rules:
+
+* Strong typography
+* Clean layout
+* Generous whitespace
+* No clutter
+
+---
+
+# UX STRATEGY
+
+* Clear hero section
+* Strong CTAs:
+
+  * View Projects
+  * Hire Me
+  * Download CV
+* Smooth navigation
+* Mobile-first responsiveness
+
+---
+
+# FEATURES
+
+* Editable project system (MDX or JSON)
+* Blog system
+* Functional contact form
+* CV download button
+* Dark/light mode toggle
+
+---
+
+# PERFORMANCE
+
+* Lighthouse score 90+
+* Optimized images
+* SEO metadata
+* Semantic HTML
+
+---
+
+# FOLDER STRUCTURE
+
+/app
+/components
+/content/projects
+/content/blog
+/lib
+/styles
+
+---
+
+# OUTPUT REQUIREMENTS
+
+Deliver:
+
+1. Full working codebase
+2. Reusable components
+3. Sample project data
+4. Sample blog posts
+5. Instructions for:
+
+   * Adding projects
+   * Editing content
+   * Deploying
+
+---
+
+# CONSTRAINTS
+
+* No generic templates
+* No unnecessary libraries
+* Clean, scalable code
+* Prioritize clarity over complexity
+
+---
+
+# FINAL INSTRUCTION
+
+After building, review the portfolio as a senior product designer:
+
+* Critique UX and design
+* Identify weak areas
+* Improve until it feels premium
+
+---
