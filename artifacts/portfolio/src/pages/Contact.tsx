@@ -63,8 +63,8 @@ export default function Contact() {
       form.reset();
     } catch (err) {
       toast({
-        title: "Something went wrong.",
-        description: err instanceof Error ? err.message : "Please try again or email directly.",
+        title: "Couldn't send your message.",
+        description: "Please email directly at olashinaolalekan@gmail.com or try again later.",
         variant: "destructive",
       });
     } finally {
