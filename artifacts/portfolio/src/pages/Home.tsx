@@ -37,17 +37,20 @@ export default function Home() {
               className="inline-flex items-center gap-2 px-3 py-1 bg-muted border border-border text-xs font-mono mb-6"
             >
               <span className="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
-              FRONTEND DEVELOPER · WORDPRESS EXPERT · UI ENGINEER
+              FRONTEND ENGINEER · WORDPRESS DEVELOPER · UI SYSTEMS
             </motion.div>
 
             <motion.h1
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.1 }}
-              className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter leading-[1.1] mb-6"
+              className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter leading-[1.05] mb-6"
             >
-              WEBSITES THAT <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-400">CONVERT.</span><br className="hidden md:block" />
-              PRODUCTS THAT <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-400">PERFORM.</span>
+              Building Fast,{" "}
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-400">Scalable</span>
+              <br className="hidden md:block" />
+              Digital{" "}
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-400">Experiences.</span>
             </motion.h1>
 
             <motion.p
@@ -56,7 +59,7 @@ export default function Home() {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="text-lg md:text-xl text-muted-foreground max-w-2xl mb-10 font-sans leading-relaxed"
             >
-              I help entrepreneurs, agencies, and brands build fast, beautiful digital products — from custom WordPress sites to modern React applications and polished UI systems.
+              Frontend developer and WordPress specialist crafting modern websites, responsive interfaces, and high-performance digital products with engineering precision.
             </motion.p>
 
             <motion.div
@@ -67,19 +70,19 @@ export default function Home() {
             >
               <Link href="/projects">
                 <Button size="lg" className="rounded-none font-mono font-bold h-14 px-8 text-sm group">
-                  VIEW PROJECTS
+                  EXPLORE PROJECTS
                   <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </Button>
               </Link>
               <Link href="/contact">
                 <Button size="lg" variant="outline" className="rounded-none font-mono font-bold h-14 px-8 text-sm">
-                  HIRE ME
+                  START A PROJECT
                 </Button>
               </Link>
               <a href="/cv-olalekan-olashina.pdf" download>
                 <Button size="lg" variant="ghost" className="rounded-none font-mono h-14 px-6 text-sm border-transparent hover:bg-muted">
                   <Download className="mr-2 w-4 h-4" />
-                  CV
+                  DOWNLOAD CV
                 </Button>
               </a>
             </motion.div>
