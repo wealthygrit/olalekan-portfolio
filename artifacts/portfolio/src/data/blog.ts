@@ -13,7 +13,7 @@ export const blogPosts: BlogPost[] = [
     title: "Why WordPress is Still the Best Platform for Client Websites in 2025",
     date: "2025-03-08",
     excerpt: "Despite the noise around headless and React, WordPress remains unbeatable for most client projects — here's why.",
-    imagePath: "/images/blog-web.png",
+    imagePath: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
     content: `
 Every few months, a new JavaScript framework drops and the dev community declares WordPress dead. I've heard it since 2018. And yet here we are in 2025, WordPress still powers over 43% of the web — and for client work, it remains my first recommendation in the majority of cases.
 
@@ -55,7 +55,7 @@ The best platform is the one that solves the client's actual problem. For most s
     title: "How I Design Landing Pages That Actually Convert",
     date: "2025-01-20",
     excerpt: "Conversion isn't magic — it's structure. Here's the framework I use for every client landing page.",
-    imagePath: "/images/blog-pcb.png",
+    imagePath: "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1200&q=80",
     content: `
 I've built landing pages for financial advisors, HR consultancies, e-commerce brands, legal firms, and educational platforms. Some of them converted exceptionally well. Some didn't. Over time, I've developed a repeatable framework for thinking about conversion — and it has nothing to do with colour psychology or button shapes.
 
@@ -105,7 +105,7 @@ Get that sequence right, and conversion follows naturally.
     title: "The Engineering Habit That Makes Me a Better Frontend Developer",
     date: "2024-11-12",
     excerpt: "A background in electrical engineering taught me one discipline that most web developers skip — and it shows in the quality of the work.",
-    imagePath: "/images/blog-embedded.png",
+    imagePath: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80",
     content: `
 I came into web development through an unusual path. Before I wrote my first line of JavaScript, I was designing circuits, reading datasheets, and debugging hardware with an oscilloscope. My training was in electronic and electrical engineering — a discipline where mistakes are expensive, specifications are rigid, and "it works on my machine" is not a valid excuse.
 

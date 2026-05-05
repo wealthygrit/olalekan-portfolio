@@ -21,7 +21,7 @@ export default function Home() {
       <section className="relative min-h-[90vh] flex items-center pt-20 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img
-            src="/images/hero-bg.png"
+            src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=1920&q=80"
             alt="Hero background"
             className="w-full h-full object-cover opacity-20 dark:opacity-30 mix-blend-luminosity"
           />

@@ -53,6 +53,16 @@ export default function ProjectDetail() {
           </div>
         </div>
 
+        {/* Project Hero Image */}
+        <div className="w-full border-b border-border overflow-hidden" style={{ maxHeight: "480px" }}>
+          <img
+            src={project.imagePath}
+            alt={project.name}
+            className="w-full h-full object-cover"
+            style={{ maxHeight: "480px", width: "100%", objectFit: "cover" }}
+          />
+        </div>
+
         {/* Project Content */}
         <div className="container mx-auto px-4 md:px-6 py-16">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-16">

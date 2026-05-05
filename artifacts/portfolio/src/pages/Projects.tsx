@@ -71,9 +71,8 @@ export default function Projects() {
                     <div className="group cursor-pointer bg-card border border-border h-full flex flex-col hover:border-primary/50 transition-colors">
                       <div className="aspect-[16/9] border-b border-border relative overflow-hidden bg-muted">
                         <div className="absolute inset-0 bg-primary/5 group-hover:bg-transparent transition-colors z-10"></div>
-                        {/* Placeholder image, using Unsplash strictly as fallback if generate_image isn't run, but instructed to use abstract tech */}
                         <img 
-                          src={`https://images.unsplash.com/photo-${project.category === 'engineering' ? '1518770660439-4636190af475' : '1555066931-4365d14bab8c'}?auto=format&fit=crop&w=800&q=80`} 
+                          src={project.imagePath}
                           alt={project.name}
                           className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-105"
                         />
