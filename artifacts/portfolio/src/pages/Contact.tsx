@@ -93,7 +93,7 @@ export default function Contact() {
             <div>
               <h1 className="text-5xl md:text-7xl font-bold tracking-tighter mb-6">INITIATE <br/> CONTACT.</h1>
               <p className="text-xl text-muted-foreground mb-12 max-w-md">
-                Available for freelance opportunities, consulting, and full-time roles in hardware or web engineering.
+                Available for freelance projects, agency partnerships, and full-time frontend or WordPress roles.
               </p>
               
               <div className="space-y-8">

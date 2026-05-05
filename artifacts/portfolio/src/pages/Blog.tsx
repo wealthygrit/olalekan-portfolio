@@ -7,7 +7,7 @@ import { useSEO } from "@/hooks/useSEO";
 export default function Blog() {
   useSEO({
     title: "Writing",
-    description: "Thoughts on engineering, software development, and the intersection of physical and digital systems."
+    description: "Practical writing on frontend development, WordPress, UI engineering, and building digital products that perform."
   });
 
   return (
@@ -17,7 +17,7 @@ export default function Blog() {
           <div className="max-w-3xl mb-16">
             <h1 className="text-5xl md:text-7xl font-bold tracking-tighter mb-6">WRITING</h1>
             <p className="text-xl text-muted-foreground">
-              Thoughts on engineering, software development, and the intersection of physical and digital systems.
+              Practical writing on frontend development, WordPress, UI engineering, and building digital products that perform.
             </p>
           </div>
 

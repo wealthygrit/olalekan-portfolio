@@ -9,119 +9,141 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
-    slug: "embedded-to-web",
-    title: "From Embedded Systems to the Web: Building Across Stacks",
-    date: "2024-11-12",
-    excerpt: "What years of embedded C taught me about writing better JavaScript — and vice versa.",
-    imagePath: "/images/blog-embedded.png",
-    content: `
-The divide between hardware and software engineering is often treated as a rigid boundary. You're either deep in the silicon, managing registers and memory addresses, or you're high up in the browser, wrestling with the DOM and React state. But after years of traversing both domains, I've realized that the underlying principles are shockingly similar — and cross-pollinating them makes you a better engineer.
-
-### Resource Constraints vs. Perceived Abundance
-
-In embedded systems, constraints are physical and absolute. A microcontroller might have 32KB of SRAM. When you write C code for an Arduino or ESP8266, every byte matters. You don't dynamically allocate memory if you can help it; you avoid memory fragmentation like the plague. 
-
-When you move to web development, the environment feels infinitely expansive. Modern browsers can consume gigabytes of RAM without breaking a sweat. It's easy to become complacent. You import a massive library for a single utility function, or you write React components that re-render unnecessarily because "the browser can handle it."
-
-But applying embedded discipline to the web changes how you build. You start treating bundle size like microcontroller memory. You optimize your React renders with the same care you'd use when writing an interrupt service routine. The result? Web applications that are blisteringly fast and resource-efficient.
-
-### State Management: From Registers to Redux
-
-At its core, all programming is about managing state over time. In a hardware context, state might exist in hardware registers, flip-flops, or EEPROM. A state machine in embedded C must be deterministic — if a system enters an undefined state, it crashes or causes physical damage.
-
-On the web, we use tools like Redux, Zustand, or React Context. A bug in web state management might just mean a button doesn't click, but the structural approach to solving the problem is identical. Learning how to design robust, deterministic state machines for hardware translates directly to building predictable, bug-free user interfaces.
-
-### Asynchronous Operations
-
-Hardware is inherently asynchronous. Sensors trigger interrupts, data arrives over UART or SPI, and timers fire independently of the main execution loop. You learn early on that blocking the main thread (with a \`delay()\` in Arduino, for example) is a sin because it prevents the system from responding to other events.
-
-This is the exact same paradigm as JavaScript's Event Loop. The way Node.js or the browser handles asynchronous callbacks and promises is conceptually parallel to an interrupt-driven hardware architecture. Understanding the physical reality of asynchronous hardware makes mastering JavaScript Promises and \`async/await\` intuitive rather than magical.
-
-### The Full System Perspective
-
-Ultimately, the greatest advantage of working across both stacks is the ability to see the full picture. When I build a web dashboard for an IoT device, I'm not just sending HTTP requests to a black box. I know exactly how the packet is parsed, how the microcontroller processes it, and how the relay physically switches the load.
-
-This end-to-end understanding removes the magic from technology. It allows for optimizations that single-domain engineers might miss, and it fosters a deep appreciation for the entire computing stack — from the electrons flowing through a PCB to the pixels rendering on a screen.
-    `
-  },
-  {
-    slug: "pcb-design-lessons",
-    title: "5 PCB Design Lessons That Make Me a Better Frontend Engineer",
-    date: "2025-01-20",
-    excerpt: "Signal integrity, layout discipline, and design-for-manufacture — principles that apply everywhere.",
-    imagePath: "/images/blog-pcb.png",
-    content: `
-Designing a Printed Circuit Board (PCB) feels like solving a complex, multi-dimensional puzzle where physics is actively trying to ruin your day. It requires immense discipline, foresight, and a healthy respect for constraints. 
-
-Interestingly, many of the principles that govern good PCB design translate beautifully to frontend web development. Here are five lessons from routing copper that have made me a better React engineer.
-
-### 1. Component Placement is 90% of the Work
-
-In PCB design, if you place your components poorly, routing the traces becomes an absolute nightmare. Good designers spend the majority of their time just moving components around before drawing a single trace.
-
-The same is true in React. If your component hierarchy and folder structure are poorly thought out, passing props and managing state becomes convoluted (often leading to prop drilling). Taking the time to properly architect the layout and modularity of your UI components saves hours of frustrating "routing" later on.
-
-### 2. Signal Integrity Matters (Keep It Local)
-
-High-speed signals on a PCB degrade over distance. You want your decoupling capacitors as close to the IC pins as possible.
-
-In frontend development, "signal integrity" is about state proximity. Global state should be used sparingly. Whenever possible, keep your state as close to the components that need it. Localizing state reduces re-renders, simplifies debugging, and keeps the application architecture clean.
-
-### 3. Design for Manufacture (DFM) = Developer Experience (DX)
-
-A PCB that works in CAD but can't be manufactured or assembled efficiently is a bad design. DFM rules ensure that vias aren't too small, traces aren't too thin, and components have enough clearance for the pick-and-place machine.
-
-In software, our "manufacturing" is the build process, and our assemblers are our fellow developers. Writing code with good DX — clear documentation, sensible linting rules, logical variable names, and modular architecture — is the software equivalent of DFM. It ensures the project can be maintained and scaled by a team.
-
-### 4. Ground Planes and Global Contexts
-
-Every PCB needs a solid ground plane to provide a clear return path for current and to reduce noise. It's a foundational layer that everything connects to.
-
-In web apps, things like your Design System, Theme Provider, or Auth Context act as the ground plane. They provide the stable, consistent foundation that the rest of the application relies upon. If your "ground plane" is noisy or fragmented, the entire application suffers from inconsistent UI or unpredictable behavior.
-
-### 5. DRC (Design Rule Check) is Your Linter
-
-Before you generate Gerber files for production, you run a DRC. It checks for shorts, clearance violations, and unconnected nets. You never send a board to the fab without passing DRC.
-
-TypeScript and ESLint are the DRC of the web world. They catch the silly mistakes — the unconnected nets and the shorts — before they ever make it to production. Respect the linter, configure it strictly, and never merge code with warnings.
-    `
-  },
-  {
-    slug: "wordpress-to-react",
-    title: "Why I'm Moving My Clients from WordPress to React",
+    slug: "wordpress-best-cms-2025",
+    title: "Why WordPress is Still the Best Platform for Client Websites in 2025",
     date: "2025-03-08",
-    excerpt: "Performance, maintainability, and the real cost of plugin dependency.",
+    excerpt: "Despite the noise around headless and React, WordPress remains unbeatable for most client projects — here's why.",
     imagePath: "/images/blog-web.png",
     content: `
-For years, WordPress has been the default answer for small to medium business websites. It's accessible, flexible, and the ecosystem is massive. I've built dozens of successful, high-converting sites using WordPress and Elementor. 
+Every few months, a new JavaScript framework drops and the dev community declares WordPress dead. I've heard it since 2018. And yet here we are in 2025, WordPress still powers over 43% of the web — and for client work, it remains my first recommendation in the majority of cases.
 
-But recently, I've been actively migrating my client base toward modern React stacks (Next.js, Vite/React, Remix). Here is why the shift is not just a technical preference, but a business necessity.
+Let me explain why, without the tribal loyalty you usually see in these debates.
 
-### The Real Cost of Plugins
+### Clients Need to Own Their Content
 
-WordPress's greatest strength is its greatest weakness. Need a form? Install a plugin. Need SEO? Plugin. Need caching? Plugin. 
+The most underrated feature of WordPress isn't Gutenberg, Elementor, or its plugin ecosystem. It's this: a client can log in on day one and update their own site.
 
-Eventually, a site accumulates 20-30 active plugins, all written by different developers with different standards. They fight for resources, load unnecessary CSS/JS on every page, and create a tangled web of dependencies. When WordPress core updates, the whole house of cards can collapse.
+For a small business owner, a coach, or a startup founder, that independence is invaluable. They don't need to file a support ticket every time they want to change a price or swap a team photo. WordPress gives them that control without requiring technical knowledge.
 
-With a React ecosystem, we build exactly what we need. We use purposeful, scoped libraries (like React Hook Form or Zod) instead of bloated plugins. The dependencies are explicit, version-controlled via npm, and resolved at build time.
+When I hand over a WordPress site, I'm handing over a tool my client can actually use. That's a product decision as much as a technical one.
 
-### Performance is Not a Plugin
+### The Plugin Ecosystem is a Feature, Not a Bug
 
-Trying to make a heavy WordPress site fast is an exercise in frustration. You add caching layers, image optimizers, and script deferrers, but you are ultimately putting bandaids on an architecture that renders pages dynamically on the server for every request (or relies heavily on complex cache invalidation).
+Developers love to criticize WordPress plugins. And yes — poorly chosen plugins create bloat, security vulnerabilities, and maintenance nightmares. But that's a developer discipline problem, not a platform problem.
 
-Modern React frameworks offer static site generation (SSG) or highly optimized server-side rendering (SSR) out of the box. A site built with Next.js or Astro doesn't need a caching plugin to be fast; speed is the default state.
+When I build a WordPress site, I'm deliberate: I choose minimal, well-maintained plugins, I audit their update history, and I avoid stacking multiple tools that do the same thing. With that discipline, the plugin ecosystem is extraordinary. Need an LMS, a booking system, a membership layer, or a WooCommerce store? The ecosystem has battle-tested solutions that would take months to build from scratch.
 
-### Security through Architecture
+### WooCommerce is Still the Most Flexible E-commerce Platform
 
-WordPress powers over 40% of the web, making it the biggest target for automated attacks. If a client forgets to update a single plugin, their site can be compromised. 
+I've worked with Shopify, WooCommerce, and custom React storefronts. For most clients — especially those who need custom pricing rules, wholesale tiers, or complex product configurations — WooCommerce wins on flexibility every time.
 
-Headless architectures inherently reduce the attack surface. When you serve static HTML/JS from a CDN, there is no database exposed to the public internet, no login page (\`wp-admin\`) for bots to brute-force, and no PHP running on the edge server to exploit.
+Shopify is great for simple stores that want to move fast. But the moment a client has specific requirements, you hit Shopify's walls. WooCommerce is open, extensible, and fully owned by the client.
 
-### The Developer Experience Translates to Client Value
+### When React and Next.js Are the Right Call
 
-When I build in React, I have TypeScript catching errors before they happen. I have component-driven architecture that allows me to build complex UIs quickly and reliably. I use Git for version control, meaning every change is tracked and reversible.
+I'm not anti-React. I build production React applications, and I recommend Next.js for the right use cases: marketing sites where performance is mission-critical, web apps with complex interactivity, or projects where the team has the technical capacity to manage a JavaScript codebase long-term.
 
-This superior Developer Experience (DX) translates directly into value for the client. Features are delivered faster, bugs are fewer, and the site is infinitely more scalable. The initial build might require more technical setup than installing a WordPress theme, but the total cost of ownership over 3-5 years is significantly lower.
+The key word is "right use cases." A local law firm, a fitness coach, or a restaurant group doesn't need a Next.js app. They need a fast, reliable, easy-to-manage website — and WordPress, built well, delivers exactly that.
+
+### The Bottom Line
+
+The best platform is the one that solves the client's actual problem. For most small and medium business websites, WordPress does that better than anything else available. I'll keep using it as my primary tool for client work — and I'll keep ignoring the Twitter developers who tell me it's dead.
+    `
+  },
+  {
+    slug: "high-converting-landing-pages",
+    title: "How I Design Landing Pages That Actually Convert",
+    date: "2025-01-20",
+    excerpt: "Conversion isn't magic — it's structure. Here's the framework I use for every client landing page.",
+    imagePath: "/images/blog-pcb.png",
+    content: `
+I've built landing pages for financial advisors, HR consultancies, e-commerce brands, legal firms, and educational platforms. Some of them converted exceptionally well. Some didn't. Over time, I've developed a repeatable framework for thinking about conversion — and it has nothing to do with colour psychology or button shapes.
+
+It starts with understanding that a landing page is a conversation, not a brochure.
+
+### Start With the Problem, Not the Product
+
+The most common mistake I see in client briefs: they want to lead with who they are. "Welcome to Dominion HR — a premier human resources consultancy serving mid-size businesses."
+
+Nobody cares. Not immediately.
+
+What visitors care about is whether you understand their problem. The hero section of every page I build leads with the pain point or desired outcome the target customer already has in their head. If you can articulate their problem better than they can, they assume you have the solution.
+
+### The Hierarchy of Trust
+
+A landing page has to earn trust progressively. I think of it as a staircase:
+
+**Step 1 — Relevance.** The headline tells the visitor they're in the right place within three seconds. If they have to scroll to figure out what you do, you've already lost them.
+
+**Step 2 — Credibility.** Social proof comes early: client logos, testimonials, numbers. Not buried at the bottom — near the top, before the first CTA. Trust must precede the ask.
+
+**Step 3 — Clarity.** What exactly do you get? What does the process look like? How much does it cost? The more ambiguity, the more friction. I push clients to be specific even when they're uncomfortable with it.
+
+**Step 4 — The Ask.** Only after relevance, credibility, and clarity does the CTA fully land. By this point, the visitor is either qualified or not. A good CTA just makes the next step obvious.
+
+### Mobile-First Isn't a Responsive Checkbox
+
+When I say mobile-first, I mean I design for mobile before desktop — not just "make sure it looks OK on small screens." More than 60% of web traffic is mobile, and most of that is social referral. The first impression for most visitors is a 390px-wide screen.
+
+That changes decisions: font sizes, button tap targets, form field spacing, and how aggressively you crop content. A desktop-first page forced into mobile always feels compressed. A mobile-first page expanded to desktop feels natural.
+
+### Speed is a Conversion Metric
+
+A one-second delay in page load reduces conversions by 7%, according to a widely cited Akamai study. I treat page speed as a primary design requirement, not an afterthought.
+
+On WordPress builds, that means: choosing a lean theme, compressing and lazy-loading images, removing unused scripts, and leveraging caching. I run every page through PageSpeed Insights before handoff. A landing page that scores under 80 on mobile isn't done yet.
+
+### The Framework in One Sentence
+
+Every landing page I build answers four questions in order: Why should you care? Why should you trust us? What exactly do you get? What do you do next?
+
+Get that sequence right, and conversion follows naturally.
+    `
+  },
+  {
+    slug: "engineering-mindset-frontend",
+    title: "The Engineering Habit That Makes Me a Better Frontend Developer",
+    date: "2024-11-12",
+    excerpt: "A background in electrical engineering taught me one discipline that most web developers skip — and it shows in the quality of the work.",
+    imagePath: "/images/blog-embedded.png",
+    content: `
+I came into web development through an unusual path. Before I wrote my first line of JavaScript, I was designing circuits, reading datasheets, and debugging hardware with an oscilloscope. My training was in electronic and electrical engineering — a discipline where mistakes are expensive, specifications are rigid, and "it works on my machine" is not a valid excuse.
+
+That background shaped how I approach frontend development in one specific way: I think in systems before I think in components.
+
+### What "Thinking in Systems" Actually Means
+
+In electronics, before you pick a single component, you define the system requirements. What's the input voltage range? What's the maximum current draw? What happens at temperature extremes? You model the whole before you build the parts.
+
+Most web developers start with the component. They open a new React file, start building the button, then the form, then realize the state management doesn't scale, then refactor. It's an iterative process that works — but it creates hidden complexity that compounds over time.
+
+When I take on a new frontend project, I spend time up front mapping the data flows, the state boundaries, and the interaction patterns before I write a component. It slows the first day. It speeds up every day after.
+
+### Specs Before Code
+
+In hardware engineering, you work from a specification. The spec defines exactly what the system must do, and your job is to realize that spec in silicon and copper.
+
+I carry this habit into web work. Before I build anything meaningful for a client, I write a brief specification: what pages exist, what each section must communicate, what the form must validate, what happens on error states. It's not a 50-page document — it's a structured set of decisions made before I open VS Code.
+
+This habit catches problems early. A client who reviews a written spec will often say "actually, we need a pricing table on that page" — much cheaper to add in a document than to retrofit into a built layout.
+
+### Tolerance Stacking: Why Small Details Compound
+
+In precision mechanical engineering, there's a concept called tolerance stacking. Individual components each have small dimensional tolerances. When you assemble a complex mechanism, those tolerances stack up — and can produce a final assembly that's outside specification even though every individual part passed QC.
+
+Web projects have the same phenomenon. A slightly ambiguous brand guideline, a vague brief, a component built without accessibility in mind, a colour that's "close enough" to the brand palette — individually, these are small. Assembled together, they produce a site that feels off even when no single element is obviously wrong.
+
+I think about tolerance stacking in my design reviews. I look for the small decisions that seem inconsequential but will compound into a perception problem at the end.
+
+### The Practical Takeaway
+
+You don't need an engineering degree to think like an engineer. The habits that carry over are simple:
+
+Define requirements before you build. Consider edge cases and failure modes early. Test at the boundaries, not just the happy path. Document decisions so future you (or a teammate) understands why, not just what.
+
+These habits don't slow you down. They move the rework — from the end of the project, where it's expensive, to the beginning, where it's cheap.
+
+That's the engineering mindset applied to frontend development. It's not glamorous. But it's the difference between a site that works and a site that lasts.
     `
   }
 ];

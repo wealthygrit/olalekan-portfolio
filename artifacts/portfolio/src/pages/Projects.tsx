@@ -9,7 +9,7 @@ import { useSEO } from "@/hooks/useSEO";
 export default function Projects() {
   useSEO({
     title: "Projects",
-    description: "A selection of engineering hardware and digital platforms I've built."
+    description: "Client work and digital products — WordPress sites, frontend applications, UI systems, and more."
   });
 
   const [filter, setFilter] = useState<"all" | "engineering" | "web">("all");
@@ -25,7 +25,7 @@ export default function Projects() {
           <div className="mb-16">
             <h1 className="text-5xl md:text-7xl font-bold tracking-tighter mb-6">PROJECTS</h1>
             <p className="text-xl text-muted-foreground max-w-2xl">
-              A selection of engineering hardware and digital platforms I've built.
+              Client work and digital products — WordPress sites, frontend applications, UI systems, and more.
             </p>
           </div>
 
@@ -36,15 +36,7 @@ export default function Projects() {
                 filter === "all" ? "bg-primary text-primary-foreground font-bold" : "text-muted-foreground hover:text-foreground"
               }`}
             >
-              ALL SYSTEMS
-            </button>
-            <button
-              onClick={() => setFilter("engineering")}
-              className={`px-4 py-2 font-mono text-sm transition-colors ${
-                filter === "engineering" ? "bg-primary text-primary-foreground font-bold" : "text-muted-foreground hover:text-foreground"
-              }`}
-            >
-              HARDWARE & ELECTRONICS
+              ALL WORK
             </button>
             <button
               onClick={() => setFilter("web")}
@@ -53,6 +45,14 @@ export default function Projects() {
               }`}
             >
               WEB & DIGITAL
+            </button>
+            <button
+              onClick={() => setFilter("engineering")}
+              className={`px-4 py-2 font-mono text-sm transition-colors ${
+                filter === "engineering" ? "bg-primary text-primary-foreground font-bold" : "text-muted-foreground hover:text-foreground"
+              }`}
+            >
+              ENGINEERING
             </button>
           </div>
 
