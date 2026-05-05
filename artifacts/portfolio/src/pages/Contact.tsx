@@ -46,18 +46,30 @@ export default function Contact() {
     },
   });
 
-  function onSubmit(data: FormValues) {
+  async function onSubmit(data: FormValues) {
     setIsSubmitting(true);
-    
-    // Simulate API call
-    setTimeout(() => {
-      setIsSubmitting(false);
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data),
+      });
+      const json = await res.json();
+      if (!res.ok) throw new Error(json.error || "Unknown error");
       toast({
         title: "Message received.",
         description: "Thanks for reaching out. I'll get back to you shortly.",
       });
       form.reset();
-    }, 1500);
+    } catch (err) {
+      toast({
+        title: "Something went wrong.",
+        description: err instanceof Error ? err.message : "Please try again or email directly.",
+        variant: "destructive",
+      });
+    } finally {
+      setIsSubmitting(false);
+    }
   }
 
   return (
