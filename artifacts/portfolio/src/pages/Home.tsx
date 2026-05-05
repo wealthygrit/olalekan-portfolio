@@ -2,64 +2,64 @@ import { PageTransition } from "@/components/layout/PageTransition";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import { motion } from "framer-motion";
-import { ArrowRight, Download, Cpu, Code2, Layers } from "lucide-react";
+import { ArrowRight, Download, Globe, Code2, Paintbrush } from "lucide-react";
 import { projects } from "@/data/projects";
 import { blogPosts } from "@/data/blog";
 import { useSEO } from "@/hooks/useSEO";
 
 export default function Home() {
   useSEO({
-    title: "Systems Engineer & Full-Stack Developer",
-    description: "Portfolio of Olalekan Olashina, a hybrid technical professional building from embedded hardware to user-facing digital platforms."
+    title: "Frontend Developer & WordPress Expert",
+    description: "Portfolio of Olalekan Olashina — Frontend Developer, WordPress Expert, and UI Engineer building high-performance digital products for clients worldwide."
   });
-  
+
   const featuredProjects = projects.slice(0, 3);
-  
+
   return (
     <PageTransition>
       {/* HERO SECTION */}
       <section className="relative min-h-[90vh] flex items-center pt-20 overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img 
-            src="/images/hero-bg.png" 
-            alt="Hero background" 
+          <img
+            src="/images/hero-bg.png"
+            alt="Hero background"
             className="w-full h-full object-cover opacity-20 dark:opacity-30 mix-blend-luminosity"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-background/50 via-background/80 to-background"></div>
         </div>
-        
+
         <div className="container mx-auto px-4 md:px-6 relative z-10">
           <div className="max-w-4xl">
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
               className="inline-flex items-center gap-2 px-3 py-1 bg-muted border border-border text-xs font-mono mb-6"
             >
               <span className="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
-              SYSTEMS ENGINEER & FULL-STACK DEVELOPER
+              FRONTEND DEVELOPER · WORDPRESS EXPERT · UI ENGINEER
             </motion.div>
-            
-            <motion.h1 
+
+            <motion.h1
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.1 }}
               className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter leading-[1.1] mb-6"
             >
-              BRIDGING <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-400">HARDWARE</span> <br className="hidden md:block"/>
-              AND <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">SOFTWARE</span>.
+              WEBSITES THAT <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-400">CONVERT.</span><br className="hidden md:block" />
+              PRODUCTS THAT <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-400">PERFORM.</span>
             </motion.h1>
-            
-            <motion.p 
+
+            <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.2 }}
               className="text-lg md:text-xl text-muted-foreground max-w-2xl mb-10 font-sans leading-relaxed"
             >
-              I design and build complete systems — from embedded hardware and PCB layouts to user-facing digital platforms. Engineering precision meets web scale.
+              I help entrepreneurs, agencies, and brands build fast, beautiful digital products — from custom WordPress sites to modern React applications and polished UI systems.
             </motion.p>
-            
-            <motion.div 
+
+            <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.3 }}
@@ -91,44 +91,44 @@ export default function Home() {
       <section className="py-24 bg-muted/30 border-y border-border">
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <motion.div 
+            <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               className="p-8 border border-border bg-card hover:border-primary/50 transition-colors group"
             >
-              <Cpu className="w-10 h-10 text-primary mb-6 group-hover:scale-110 transition-transform" />
-              <h3 className="text-xl font-bold mb-3 tracking-tight">Embedded Systems</h3>
+              <Code2 className="w-10 h-10 text-primary mb-6 group-hover:scale-110 transition-transform" />
+              <h3 className="text-xl font-bold mb-3 tracking-tight">Frontend Engineering</h3>
               <p className="text-muted-foreground text-sm leading-relaxed">
-                Microcontroller programming, sensor integration, IoT architecture, and firmware development in C/C++.
+                React, Next.js, Tailwind CSS, and modern JavaScript — building fast, accessible, pixel-perfect interfaces that users love.
               </p>
             </motion.div>
-            
-            <motion.div 
+
+            <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.1 }}
               className="p-8 border border-border bg-card hover:border-primary/50 transition-colors group"
             >
-              <Layers className="w-10 h-10 text-primary mb-6 group-hover:scale-110 transition-transform" />
-              <h3 className="text-xl font-bold mb-3 tracking-tight">Hardware Design</h3>
+              <Globe className="w-10 h-10 text-primary mb-6 group-hover:scale-110 transition-transform" />
+              <h3 className="text-xl font-bold mb-3 tracking-tight">WordPress & CMS</h3>
               <p className="text-muted-foreground text-sm leading-relaxed">
-                Circuit schematics, PCB layout using KiCad, thermal management, and power electronics design.
+                Custom WordPress builds, Elementor, WooCommerce, and headless CMS setups — scalable sites that clients can manage themselves.
               </p>
             </motion.div>
-            
-            <motion.div 
+
+            <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.2 }}
               className="p-8 border border-border bg-card hover:border-primary/50 transition-colors group"
             >
-              <Code2 className="w-10 h-10 text-primary mb-6 group-hover:scale-110 transition-transform" />
-              <h3 className="text-xl font-bold mb-3 tracking-tight">Web Engineering</h3>
+              <Paintbrush className="w-10 h-10 text-primary mb-6 group-hover:scale-110 transition-transform" />
+              <h3 className="text-xl font-bold mb-3 tracking-tight">UI Systems & Design</h3>
               <p className="text-muted-foreground text-sm leading-relaxed">
-                Modern frontend architecture with React, robust backend services, and high-performance digital platforms.
+                Design systems, component libraries, and brand-consistent UI — bridging the gap between design and production-ready code.
               </p>
             </motion.div>
           </div>
@@ -141,7 +141,7 @@ export default function Home() {
           <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
             <div>
               <h2 className="text-sm font-mono text-primary mb-2 font-bold uppercase">Selected Work</h2>
-              <h3 className="text-4xl md:text-5xl font-bold tracking-tighter">ENGINEERING & DIGITAL</h3>
+              <h3 className="text-4xl md:text-5xl font-bold tracking-tighter">CLIENT WORK & DIGITAL PRODUCTS</h3>
             </div>
             <Link href="/projects">
               <Button variant="outline" className="rounded-none font-mono">
@@ -152,7 +152,7 @@ export default function Home() {
 
           <div className="grid grid-cols-1 gap-12">
             {featuredProjects.map((project, i) => (
-              <motion.div 
+              <motion.div
                 key={project.slug}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -163,10 +163,10 @@ export default function Home() {
                   <Link href={`/projects/${project.slug}`}>
                     <div className="aspect-[16/9] bg-muted border border-border overflow-hidden relative cursor-pointer">
                       <div className="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors z-10"></div>
-                      <img 
-                        src={`https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80`} 
+                      <img
+                        src={`https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80`}
                         alt={project.name}
-                        className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-105" 
+                        className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-105"
                       />
                     </div>
                   </Link>
@@ -194,7 +194,7 @@ export default function Home() {
                   </div>
                   <Link href={`/projects/${project.slug}`}>
                     <Button variant="link" className="p-0 h-auto font-mono text-primary font-bold rounded-none hover:no-underline group/btn">
-                      VIEW CASE STUDY 
+                      VIEW CASE STUDY
                       <ArrowRight className="ml-2 w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
                     </Button>
                   </Link>
@@ -216,15 +216,15 @@ export default function Home() {
               </span>
             </Link>
           </div>
-          
+
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {blogPosts.map((post) => (
               <Link key={post.slug} href={`/blog/${post.slug}`}>
                 <div className="group cursor-pointer border border-border h-full flex flex-col bg-background hover:border-primary/50 transition-colors">
                   <div className="aspect-[16/9] border-b border-border overflow-hidden">
-                    <img 
-                      src={post.imagePath} 
-                      alt={post.title} 
+                    <img
+                      src={post.imagePath}
+                      alt={post.title}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                   </div>

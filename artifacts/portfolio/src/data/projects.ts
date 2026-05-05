@@ -12,39 +12,6 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "audio-amplifier",
-    name: "100W Audio Power Amplifier",
-    description: "High-fidelity audio amplifier with custom PCB layout and thermal management design.",
-    problem: "Needed a robust, high-power audio amplifier with low distortion for live sound applications.",
-    approach: "Designed the circuit schematic using complementary symmetry topology, optimized biasing, and created a custom PCB layout with proper thermal management.",
-    solution: "A fully functional 100W RMS amplifier delivering clean audio output with THD under 0.05%, featuring overcurrent protection and proper heatsinking.",
-    technologies: ["Circuit Design", "PCB Layout", "Analog Electronics", "KiCad", "LTSpice"],
-    outcome: "Successfully built and tested — clean audio reproduction at full rated power with no oscillation or thermal issues.",
-    category: "engineering"
-  },
-  {
-    slug: "smart-energy-plug",
-    name: "Smart Energy Control Plug System",
-    description: "IoT-enabled plug system for remote power monitoring and control of electrical devices.",
-    problem: "Rising energy costs and inefficiency from devices left on standby required a smart monitoring solution.",
-    approach: "Combined current sensing (ACS712), a microcontroller, and relay switching with a simple web interface for remote control and monitoring.",
-    solution: "A smart plug that measures real-time power consumption, logs usage data, and allows remote on/off switching via web dashboard.",
-    technologies: ["Embedded C", "Arduino", "ACS712", "ESP8266", "IoT", "Relay Control"],
-    outcome: "Demonstrated 18% energy reduction in test environment by identifying and eliminating standby consumption.",
-    category: "engineering"
-  },
-  {
-    slug: "water-flow-measurement",
-    name: "Arduino Water Flow Measurement System",
-    description: "Automated system for measuring and logging water flow rates using Hall-effect sensors.",
-    problem: "Manual water flow measurement in lab settings was imprecise and time-consuming.",
-    approach: "Integrated a Hall-effect flow sensor with an Arduino Uno, calibrated the pulse-per-litre rating, and built a serial-output data logger.",
-    solution: "An accurate, low-cost flow measurement system reading volumes in real-time with ±2% accuracy, displaying data on an LCD and logging over serial.",
-    technologies: ["Arduino", "C++", "Hall-Effect Sensors", "LCD Interface", "Serial Communication"],
-    outcome: "Used in lab demonstrations; improved measurement accuracy by 40% vs manual methods.",
-    category: "engineering"
-  },
-  {
     slug: "credit-matters-academy",
     name: "Credit Matters Academy",
     description: "Educational platform for financial literacy and credit repair coaching.",
@@ -131,5 +98,38 @@ export const projects: Project[] = [
     technologies: ["WordPress", "Elementor", "CSS", "UI Design"],
     outcome: "Site positioned the firm professionally; used in networking and BD materials.",
     category: "web"
+  },
+  {
+    slug: "audio-amplifier",
+    name: "100W Audio Power Amplifier",
+    description: "High-fidelity audio amplifier with custom PCB layout and thermal management design.",
+    problem: "Needed a robust, high-power audio amplifier with low distortion for live sound applications.",
+    approach: "Designed the circuit schematic using complementary symmetry topology, optimized biasing, and created a custom PCB layout with proper thermal management.",
+    solution: "A fully functional 100W RMS amplifier delivering clean audio output with THD under 0.05%, featuring overcurrent protection and proper heatsinking.",
+    technologies: ["Circuit Design", "PCB Layout", "Analog Electronics", "KiCad", "LTSpice"],
+    outcome: "Successfully built and tested — clean audio reproduction at full rated power with no oscillation or thermal issues.",
+    category: "engineering"
+  },
+  {
+    slug: "smart-energy-plug",
+    name: "Smart Energy Control Plug System",
+    description: "IoT-enabled plug system for remote power monitoring and control of electrical devices.",
+    problem: "Rising energy costs and inefficiency from devices left on standby required a smart monitoring solution.",
+    approach: "Combined current sensing (ACS712), a microcontroller, and relay switching with a simple web interface for remote control and monitoring.",
+    solution: "A smart plug that measures real-time power consumption, logs usage data, and allows remote on/off switching via web dashboard.",
+    technologies: ["Embedded C", "Arduino", "ACS712", "ESP8266", "IoT", "Relay Control"],
+    outcome: "Demonstrated 18% energy reduction in test environment by identifying and eliminating standby consumption.",
+    category: "engineering"
+  },
+  {
+    slug: "water-flow-measurement",
+    name: "Arduino Water Flow Measurement System",
+    description: "Automated system for measuring and logging water flow rates using Hall-effect sensors.",
+    problem: "Manual water flow measurement in lab settings was imprecise and time-consuming.",
+    approach: "Integrated a Hall-effect flow sensor with an Arduino Uno, calibrated the pulse-per-litre rating, and built a serial-output data logger.",
+    solution: "An accurate, low-cost flow measurement system reading volumes in real-time with ±2% accuracy, displaying data on an LCD and logging over serial.",
+    technologies: ["Arduino", "C++", "Hall-Effect Sensors", "LCD Interface", "Serial Communication"],
+    outcome: "Used in lab demonstrations; improved measurement accuracy by 40% vs manual methods.",
+    category: "engineering"
   }
 ];
