@@ -18,7 +18,7 @@ Required env vars/secrets:
 - **Monorepo tool**: pnpm workspaces
 - **Node.js**: 24, **Package manager**: pnpm, **TypeScript**: 5.9
 - **Frontend**: React + Vite + Tailwind CSS + Framer Motion + wouter (routing)
-- **Backend**: Express 5 + Nodemailer (Gmail SMTP) + Zod validation
+- **Backend**: Express 5 (healthz only); contact form uses Formspree (no server-side email)
 - **Build**: esbuild (CJS bundle for API server)
 
 ## Where things live

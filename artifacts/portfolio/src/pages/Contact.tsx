@@ -49,13 +49,21 @@ export default function Contact() {
   async function onSubmit(data: FormValues) {
     setIsSubmitting(true);
     try {
-      const res = await fetch("/api/contact", {
+      const res = await fetch("https://formspree.io/f/xqenbqkj", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
         body: JSON.stringify(data),
       });
       const json = await res.json();
-      if (!res.ok) throw new Error(json.error || "Unknown error");
+      if (!res.ok) {
+        throw new Error(
+          json.errors?.map((e: { message: string }) => e.message).join(", ") ||
+            "Submission failed"
+        );
+      }
       toast({
         title: "Message received.",
         description: "Thanks for reaching out. I'll get back to you shortly.",
@@ -64,7 +72,10 @@ export default function Contact() {
     } catch (err) {
       toast({
         title: "Couldn't send your message.",
-        description: "Please email directly at olashinaolalekan@gmail.com or try again later.",
+        description:
+          err instanceof Error
+            ? err.message
+            : "Please try again or email directly.",
         variant: "destructive",
       });
     } finally {
