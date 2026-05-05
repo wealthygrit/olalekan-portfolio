@@ -44,7 +44,7 @@ export default function Home() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.1 }}
-              className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter leading-[1.05] mb-6"
+              className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter leading-[1.1] mb-6"
             >
               Building Fast,{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-400">Scalable</span>
